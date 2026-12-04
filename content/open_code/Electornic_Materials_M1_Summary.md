@@ -1,8 +1,7 @@
 ---
 publish: true
-permalink: /
 created: 2026-12-04T15:14:13.989Z
-modified: 2026-12-04T18:04:50.078Z
+modified: 2026-12-04T18:08:50.750Z
 ---
 
 # Electronic Materials M1 — Comprehensive Summary
