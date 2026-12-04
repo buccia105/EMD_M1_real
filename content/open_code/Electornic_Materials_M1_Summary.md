@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-04T15:14:13.989Z
-modified: 2026-12-04T18:08:50.750Z
+modified: 2026-12-04T18:18:24.530Z
 ---
 
 # Electronic Materials M1 — Comprehensive Summary
@@ -10,7 +10,6 @@ modified: 2026-12-04T18:08:50.750Z
 **Sources:** Giancoli *Physics for Scientists & Engineers with Modern Physics*, 4th ed., Ch. 37–40 + lecture slides Quantum 1–3  
 **Format:** Obsidian-compatible Markdown (LaTeX math `$...$` / `$$...$$`, callouts, wikilinks)  
 **Graphs:** `graphs/*.png` | **Derivations:** `derivations/*.md`
-**Session ID:** opencode -s ses_dbe707818ffeqxjmlrlujwVyTU
 
 ---
 
